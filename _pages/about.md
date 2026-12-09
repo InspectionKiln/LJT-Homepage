@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology and a member of the HKUST NLP Group. My PhD supervisor is Professor Junxian He. I graduated from Shanghai Jiao Tong University with a B.Eng. in June 2024.
+I am a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology and a member of the HKUST NLP Group, led by Professor Junxian He. My PhD supervisor is Professor Junxian He. I graduated from Shanghai Jiao Tong University with a B.Eng. in June 2024.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 
@@ -49,21 +49,21 @@ My research focuses on natural language processing and machine learning. My rese
 
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**  
    Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He  
-   EMNLP 2024. First author. Has GitHub code repository: Universal_Truthfulness_Hyperplane.
+   Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing). First author. Has GitHub code repository: Universal_Truthfulness_Hyperplane.
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**  
    Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He  
-   ICML 2024. Co-author.
+   Published at ICML 2024 (International Conference on Machine Learning). Co-author.
 
 ### 2023
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**  
    Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He  
-   NeurIPS 2023. Co-author.
+   Published at NeurIPS 2023 (Neural Information Processing Systems). Co-author.
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**  
    Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He  
-   NeurIPS 2023. Co-author.
+   Published at NeurIPS 2023 (Neural Information Processing Systems). Co-author.
 
 ## Skills
 
